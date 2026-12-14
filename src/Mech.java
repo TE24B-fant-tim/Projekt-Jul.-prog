@@ -1,4 +1,4 @@
-public class Mech extends Unit {
+public class Mech extends Unit implements FLyboy{
     private int Shells;
 
     public Mech(int Shells){
@@ -18,5 +18,8 @@ public class Mech extends Unit {
             lever = false;
         }
     }
-
+    @Override
+    public boolean getAreal() {
+        return false;
+    }
 }

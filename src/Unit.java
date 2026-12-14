@@ -2,13 +2,14 @@ abstract class Unit {
     private int Liv;
     private String Namn;
     private int Skada; 
-    private boolean lever;
+    private boolean Lever;
+    
 
     public Unit(int Liv, String namn, int Skada, boolean lever){
         this.Liv = Liv;
         this.Namn = namn;
         this.Skada = Skada;
-        this.lever = lever;
+        this.Lever = lever;
     } 
     public int getLiv(){
         return Liv;

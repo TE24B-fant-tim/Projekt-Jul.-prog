@@ -1,4 +1,4 @@
-public class Infantry extends Unit {
+public class Infantry extends Unit implements FLyboy {
 private int Ammo;
 
     public Infantry(int ammo){
@@ -18,7 +18,10 @@ private int Ammo;
             lever = false;
         }
     }
-
+    @Override
+    public boolean getAreal() {
+        return false;
+    }
 }
 
 
